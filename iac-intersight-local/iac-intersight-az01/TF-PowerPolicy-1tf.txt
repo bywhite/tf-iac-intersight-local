@@ -1,0 +1,64 @@
+{
+  "ObjectType": "power.Policy.List",
+  "Results": [
+    {
+      "AccountMoid": "683e04e7756461330167c270",
+      "AllocatedBudget": 0,
+      "Ancestors": [],
+      "ClassId": "power.Policy",
+      "CreateTime": "2025-07-28T20:00:33.557Z",
+      "Description": "built by Terraform dc1-az1",
+      "DomainGroupMoid": "683e04e7756461330167c271",
+      "DynamicRebalancing": "Enabled",
+      "ExtendedPowerCapacity": "Enabled",
+      "ModTime": "2025-07-28T20:22:58.593Z",
+      "Moid": "6887d6e16275723001db5ede",
+      "Name": "dc1-az1-esx8u2-01-server-power-low",
+      "ObjectType": "power.Policy",
+      "Organization": {
+        "ClassId": "mo.MoRef",
+        "Moid": "683e04eb69726533012a52c4",
+        "ObjectType": "organization.Organization",
+        "link": "https://us-east-1.intersight.com/api/v1/organization/Organizations/683e04eb69726533012a52c4"
+      },
+      "Owners": [
+        "683e04e7756461330167c270"
+      ],
+      "PermissionResources": [
+        {
+          "ClassId": "mo.MoRef",
+          "Moid": "683e04eb69726533012a52c4",
+          "ObjectType": "organization.Organization",
+          "link": "https://us-east-1.intersight.com/api/v1/organization/Organizations/683e04eb69726533012a52c4"
+        }
+      ],
+      "PowerPriority": "Medium",
+      "PowerProfiling": "Enabled",
+      "PowerRestoreState": "AlwaysOn",
+      "PowerSaveMode": "Enabled",
+      "ProcessorPackagePowerLimit": "Default",
+      "Profiles": [
+        {
+          "ClassId": "mo.MoRef",
+          "Moid": "6887d6e277696e3001e7cf36",
+          "ObjectType": "server.ProfileTemplate",
+          "link": "https://us-east-1.intersight.com/api/v1/server/ProfileTemplates/6887d6e277696e3001e7cf36"
+        }
+      ],
+      "RedundancyMode": "Grid",
+      "SharedScope": "",
+      "Tags": [
+        {
+          "Key": "az",
+          "Value": "dc1-az1"
+        },
+        {
+          "Key": "environment",
+          "Value": "dev"
+        },
+        {
+          "Key": "orchestrator",
+          "Value": "Terraform"
+        }
+      ]
+    },

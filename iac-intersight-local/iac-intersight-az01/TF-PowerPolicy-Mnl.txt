@@ -1,0 +1,41 @@
+    {
+      "AccountMoid": "683e04e7756461330167c270",
+      "AllocatedBudget": 0,
+      "Ancestors": [],
+      "ClassId": "power.Policy",
+      "CreateTime": "2025-07-28T20:34:16.214Z",
+      "Description": "",
+      "DomainGroupMoid": "683e04e7756461330167c271",
+      "DynamicRebalancing": "Enabled",
+      "ExtendedPowerCapacity": "Enabled",
+      "ModTime": "2025-07-28T20:34:16.215Z",
+      "Moid": "6887dec86275723001e19f3b",
+      "Name": "mnl-dc1-az1-esx8u2-01-server-power-med",
+      "ObjectType": "power.Policy",
+      "Organization": {
+        "ClassId": "mo.MoRef",
+        "Moid": "683e04eb69726533012a52c4",
+        "ObjectType": "organization.Organization",
+        "link": "https://us-east-1.intersight.com/api/v1/organization/Organizations/683e04eb69726533012a52c4"
+      },
+      "Owners": [
+        "683e04e7756461330167c270"
+      ],
+      "PermissionResources": [
+        {
+          "ClassId": "mo.MoRef",
+          "Moid": "683e04eb69726533012a52c4",
+          "ObjectType": "organization.Organization",
+          "link": "https://us-east-1.intersight.com/api/v1/organization/Organizations/683e04eb69726533012a52c4"
+        }
+      ],
+      "PowerPriority": "Medium",
+      "PowerProfiling": "Enabled",
+      "PowerRestoreState": "LastState",
+      "PowerSaveMode": "Enabled",
+      "ProcessorPackagePowerLimit": "Default",
+      "Profiles": [],
+      "RedundancyMode": "Grid",
+      "SharedScope": "",
+      "Tags": []
+    },
